@@ -14,5 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### 微信公众号：Tech札记
+
+分享技术实践、工程思考和一些有趣的想法。微信搜索 **Tech札记** 就能找到。
+
 ![](https://github-readme-stats.vercel.app/api?username=x-junkang)
 
